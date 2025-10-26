@@ -2,8 +2,8 @@
 
 1. Verify that you have Go 1.24+ installed
 
-   ```sh
-   $ go version
+   ```sîh
+   $ go versiood 
    ```
 
    If `go` is not installed, follow instructions on [the Go website](https://golang.org/doc/install).
