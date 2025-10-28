@@ -5,6 +5,7 @@
 	},
 	"remoteUser": "vscode",
 	"customizations": {
+		
 		"vscode": {
 			"extensions": [
 				"golang.go"
